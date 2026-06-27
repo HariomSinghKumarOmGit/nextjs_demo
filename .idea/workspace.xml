@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bc55ff98-e417-46a8-a8d6-a656ffd375a4" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../fcheckx/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/../fcheckx/.env.example" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../fcheckx/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../fcheckx/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../fcheckx/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../fcheckx/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/.eslintrc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/.prettierrc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/_components/AboutMe.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/_components/Banner.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/_components/Experiences.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/_components/Project.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/_components/ProjectList.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/_components/Skills.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/_components/StickyEmail.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/globals.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/layout.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/page.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/projects/[slug]/_components/ProjectDetails.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/projects/[slug]/page.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/sitemap.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/app/template.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/ArrowAnimation.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/Button.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/CustomCursor.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/Footer.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/Navbar.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/ParticleBackground.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/Preloader.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/ScrollProgressIndicator.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/SectionTitle.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/TransitionLink.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/icons/SectionFlower.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/icons/index.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/components/icons/svgs/section-flower.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/lib/data.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/lib/sleep.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/lib/utils.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/next.config.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/pnpm-lock.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/postcss.config.mjs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/googleb73ec97d9cf6ea95.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/aws.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/bootstrap.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/docker.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/express.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/framer-motion.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/framer-motion.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/git.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/github.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/gsap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/js.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/matplotlib.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/mongodb.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/mongodb.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/mysql.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/nest.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/next.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/node.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/pandas.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/postgreSQL.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/prisma.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/pytorch.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/react.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/redux.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/sass.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/tailwind.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/logo/ts.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/consulting-finance-1-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/consulting-finance-1-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/consulting-finance-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/consulting-finance-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/consulting-finance-3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/devLinks-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/devLinks-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/devLinks-3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/epikcart-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/epikcart-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/epikcart-3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/epikcart-4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/epikcart-5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/mti-electronics-1.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/mti-electronics-2.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/property-pro-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/property-pro-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/property-pro-3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/resume-roaster-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/resume-roaster-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/images/resume-roaster-3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/long/consulting-finance.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/long/devLinks.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/long/epikcart.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/long/mti-electronics.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/long/property-pro.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/long/resume-roaster.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/thumbnail/consulting-finance.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/thumbnail/devLinks.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/thumbnail/epikcart.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/thumbnail/mti-electronics.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/thumbnail/property-pro.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/public/projects/thumbnail/resume-roaster.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/tailwind.config.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/tsconfig.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../portfolio-2.0/types/index.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../social-self/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/../social-self/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../social-self/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/../social-self/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../social-self/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../social-self/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3Fhq0cS3uty3siTSYbFRhsLaWzK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;29-26-11-10-5-hariom&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/hariomsingh/Desktop/nextjs/node_modules/typescript/lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-WS-253.29346.242" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bc55ff98-e417-46a8-a8d6-a656ffd375a4" name="Changes" comment="" />
+      <created>1782537427280</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782537427280</updated>
+      <workItem from="1782537428227" duration="1313000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
